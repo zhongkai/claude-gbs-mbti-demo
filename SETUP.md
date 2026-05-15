@@ -18,7 +18,7 @@ Steps **3**, **5**, and **6** can also be driven from the plugin (`create_scene`
 - [ ] This repo cloned; you are reading this at `<repo-root>/SETUP.md`.
 - [ ] `gbs` plugin installed in Claude Code:
   ```
-  /plugin marketplace add https://github.com/zhongkai/claude-gbs-marketplace
+  /plugin marketplace add https://github.com/gbs-toolkit/claude-gbs-marketplace
   /plugin install gbs@gbs-toolkit
   ```
 - [ ] `.mcp.json` created from the template (see [Plugin configuration](#plugin-configuration) below).

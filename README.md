@@ -1,13 +1,13 @@
 # claude-gbs-mbti-demo
 
-A small MBTI personality test built on **GB Studio 4.x**, used as the reference project for the [`gbs`](https://github.com/zhongkai/claude-gbs-plugin) Claude Code plugin.
+A small MBTI personality test built on **GB Studio 4.x**, used as the reference project for the [`gbs`](https://github.com/gbs-toolkit/claude-gbs-plugin) Claude Code plugin.
 
 The repo is itself the GB Studio project tree plus the design docs needed to (re)generate the quiz with Claude.
 
 ## Quick start
 
 ```
-git clone https://github.com/zhongkai/claude-gbs-mbti-demo.git
+git clone https://github.com/gbs-toolkit/claude-gbs-mbti-demo.git
 cd claude-gbs-mbti-demo
 cp .mcp.json.example .mcp.json
 # edit .mcp.json and fill in OPENAI_API_KEY (or another sprite provider key)
@@ -16,7 +16,7 @@ cp .mcp.json.example .mcp.json
 Then in Claude Code:
 
 ```
-/plugin marketplace add https://github.com/zhongkai/claude-gbs-marketplace
+/plugin marketplace add https://github.com/gbs-toolkit/claude-gbs-marketplace
 /plugin install gbs@gbs-toolkit
 ```
 
