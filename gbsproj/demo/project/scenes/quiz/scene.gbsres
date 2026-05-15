@@ -1,0 +1,1103 @@
+{
+  "_resourceType": "scene",
+  "id": "5780d198-a0f3-4410-8832-ca0f713b4651",
+  "_index": 2,
+  "type": "TOPDOWN",
+  "name": "quiz",
+  "symbol": "scene_quiz",
+  "x": 620,
+  "y": 100,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "f8b1c7ad-7bb2-44b2-8189-175ae8698f11",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "id": "16d2525f-e2b3-4bba-bff9-2b3a1ea0f622",
+      "command": "EVENT_SWITCH",
+      "args": {
+        "variable": "0",
+        "choices": 20,
+        "value0": 0,
+        "value1": 1,
+        "value2": 2,
+        "value3": 3,
+        "value4": 4,
+        "value5": 5,
+        "value6": 6,
+        "value7": 7,
+        "value8": 8,
+        "value9": 9,
+        "value10": 10,
+        "value11": 11,
+        "value12": 12,
+        "value13": 13,
+        "value14": 14,
+        "value15": 15,
+        "value16": 16,
+        "value17": 17,
+        "value18": 18,
+        "value19": 19
+      },
+      "children": {
+        "false": [],
+        "true0": [
+          {
+            "id": "a671e9f3-7abf-40a8-a52e-6ec6d70c98f5",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "At a party, you tend to:",
+              "trueText": "Mingle widely",
+              "falseText": "Chat with one",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "80b6f477-a6e2-447f-92b2-3fa61f2e49d1",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "ab5bec82-73f9-4f68-b078-85c7f2f70752",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "21440149-b573-4a18-84e2-1164576cbf0a",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true1": [
+          {
+            "id": "e80675cf-315b-4fc4-ba47-a638ef798831",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "You trust more:",
+              "trueText": "Facts and data",
+              "falseText": "Hunches, hints",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "cdd9901a-6f83-4a00-94d1-b34317399102",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "c61432c2-c2a6-4e48-a839-1501113be541",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "0b3eabd8-abf4-4372-9af7-dac92c369223",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true2": [
+          {
+            "id": "222952fc-3204-4340-bc8d-38191422129c",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "When deciding, you lead with:",
+              "trueText": "Logic first",
+              "falseText": "People first",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "4849447e-dc67-49ca-9c35-bf4d061df657",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "27002b06-b34d-4afb-885d-64d364e9f207",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "31168e86-a12e-4616-a17f-1b497b807bb3",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true3": [
+          {
+            "id": "9a67add3-084c-4867-82f7-9ab548a92d17",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "You prefer to:",
+              "trueText": "Plan ahead",
+              "falseText": "Stay flexible",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "d2325aa1-0dbe-462f-93cf-b192bd6ad756",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "3752e4d2-1113-479d-bed9-5c7e44458fae",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "492e0ce0-9db5-4948-970e-931f8f29b64f",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true4": [
+          {
+            "id": "4a8121c4-6a52-4ce6-b453-f96f14d0fea6",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "After a busy week:",
+              "trueText": "Go out & mix",
+              "falseText": "Stay in, rest",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "2c9c494b-5693-4963-ad12-3a8350ebaf3d",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "0dd91cfc-ad77-4cd6-9832-95af0063ac71",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "ebc799c9-ddd1-494c-938e-f9e954fc9c4a",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true5": [
+          {
+            "id": "8078a492-dabd-4c22-8224-64bc10f21173",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "When reading, you pick:",
+              "trueText": "A how-to guide",
+              "falseText": "An ideas book",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "88c08176-5d88-40ce-aee2-792ff8cbaf93",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "e9946dbf-4806-41c7-ade2-6eacffdf725b",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "3288739e-555b-4f45-bf75-f954a2225446",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true6": [
+          {
+            "id": "765b1e33-788c-4971-ac5a-05906b378f04",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "A friend is upset. You:",
+              "trueText": "Offer advice",
+              "falseText": "Sit and listen",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "08e064bc-b33b-45ff-8b42-d4cbe5b9f918",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "03fedc0a-427f-403e-8f21-7a0969229f8f",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "813a981a-23d7-467b-bfb5-f8c4f11e744c",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true7": [
+          {
+            "id": "5486d2b9-c361-4523-bbf2-54a4c11971fa",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "Your desk tends to be:",
+              "trueText": "Neat, sorted",
+              "falseText": "Busy, alive",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "033afdb0-320f-458d-91b3-2113951d30a4",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "7cdb9ea4-ddad-467b-9f2b-29c45093b07a",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "df2a5514-4988-461a-827c-2b9f7c18c413",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true8": [
+          {
+            "id": "66b7b0af-863d-4aa3-ac21-a72aff87c30d",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "In a new group, you:",
+              "trueText": "Say hi first",
+              "falseText": "Wait, observe",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "e37cd5cf-c054-4928-b5a6-c36288ae03c2",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "374589f2-a66f-443e-bdc4-5f825f75568c",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "e7602764-f185-48ce-9350-2cb95fa29aea",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true9": [
+          {
+            "id": "c3010635-40aa-417b-8051-7d4580a6788e",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "You notice first:",
+              "trueText": "What is there",
+              "falseText": "What could be",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "bcc9dd02-650c-4a64-ae3b-4dbefcf3f2e4",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "d0515681-567d-4f7d-a810-cd4c853090f3",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "1afd175e-7c3c-474c-b53c-b054e2acf613",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true10": [
+          {
+            "id": "cfa9762d-823b-459e-aa3f-60c1247c2714",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "Good feedback is:",
+              "trueText": "Clear, honest",
+              "falseText": "Kind, gentle",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "a3062223-9251-49ec-9ecb-bdeb20472ab0",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "2dcaf4c5-9da0-4f3a-b234-96ee72c41de8",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "ed41ad5c-4d69-46bf-b377-8731f4160814",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true11": [
+          {
+            "id": "2e472b39-0bde-4d2b-8d50-f5c09d1fb0a1",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "Deadlines make you:",
+              "trueText": "Start early",
+              "falseText": "Sprint at end",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "54bd95d6-c9db-43bb-bed6-7db877ea9e26",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "06d76e18-2c8f-47a2-9096-1895874af8ff",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "9e816eed-5251-4549-bb11-50b83f6eeed7",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true12": [
+          {
+            "id": "e2b68242-b4a7-428c-a71b-cecb4a396b10",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "You think best:",
+              "trueText": "Out loud",
+              "falseText": "Alone, quiet",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "d9796eb9-afaf-432c-98f6-3b727b65a4fe",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "3ee590e0-8710-40a2-97f3-a67f27e52310",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "f4e6d103-1e3b-41c6-904d-101e9bc4db0f",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true13": [
+          {
+            "id": "8db00b1f-ba34-4b97-9a2e-254bfcbf8722",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "In problems you focus on:",
+              "trueText": "The details",
+              "falseText": "Big picture",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "ea1243ae-a21a-4fa6-93a8-4a1297ff9c1f",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "23794534-62e7-424c-89eb-3180048ac724",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "ee388cf3-ea7d-452c-8195-8e736c66883a",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true14": [
+          {
+            "id": "995d1cd1-4bbb-4eb9-a4c6-08ade3c0dea3",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "You value more:",
+              "trueText": "Fairness",
+              "falseText": "Harmony",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "54351338-ab72-43a6-a854-c3261e56592b",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "d2139b46-3fd1-4fe4-93e7-b00910c2794d",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "5ac34375-42c3-430a-bb51-e8c0941e901d",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true15": [
+          {
+            "id": "a3e6155c-12ac-4639-a32c-3b26fd17721a",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "Trips feel best when:",
+              "trueText": "Fully planned",
+              "falseText": "Loose and free",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "f61bf515-efa9-41b4-bc14-b55c138fa088",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "57f5314b-efbb-4359-8fd8-8ad577949a94",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "bf2524d0-6ade-439b-aaa2-557c3373114d",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true16": [
+          {
+            "id": "f35cc433-d17f-42e7-a47b-e024ff3fc1cb",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "Long weekends feel best:",
+              "trueText": "Full of plans",
+              "falseText": "Mostly quiet",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "fe2b2eb5-f367-403a-95f9-450e13b6d494",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "cee6808c-7d7b-467a-a17d-742a08e4162b",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "a0fb3ffe-0edd-4e87-9152-c35b0eb2cc31",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "1"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true17": [
+          {
+            "id": "38685f1a-0d29-400f-a838-f586c02d7363",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "You describe yourself as:",
+              "trueText": "Down to earth",
+              "falseText": "Head in clouds",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "97e3e56a-cf2c-40f4-b8b3-338bc4eed1e9",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "e3d77818-9d2d-4e92-92ed-aec1dca3badd",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "4774d71d-32ec-444d-833a-df526910ff63",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "2"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true18": [
+          {
+            "id": "981de96c-05d5-4fa9-8ad8-90b3c7152f9f",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "When judging, you ask:",
+              "trueText": "Is it true?",
+              "falseText": "Does it help?",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "2b64ab55-0ef0-48ed-a030-3dd0b619c5e2",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "52da26a4-ca90-4934-9354-8beff8cb694d",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "1f655231-071c-4619-b610-f65b65424659",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "3"
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "true19": [
+          {
+            "id": "d90fb9c3-49ad-4352-821e-33e06679ed52",
+            "command": "EVENT_CHOICE",
+            "args": {
+              "text": "You finish tasks:",
+              "trueText": "Well ahead",
+              "falseText": "Right on time",
+              "variable": "5"
+            }
+          },
+          {
+            "id": "7e446815-31ab-487e-b859-e6edd6f17d4c",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "variable": "5",
+              "operator": "==",
+              "comparator": 1
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "3bd6ad59-336a-4111-9c51-959de9eef929",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ],
+              "false": [
+                {
+                  "id": "b5c42b98-cd44-4db7-b739-93e9cb037e5b",
+                  "command": "EVENT_DEC_VALUE",
+                  "args": {
+                    "variable": "4"
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "795baf29-c9ba-424b-891b-a563363de60e",
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "0"
+      }
+    },
+    {
+      "id": "adca63a4-3a42-441b-9eee-1c6d11ede66d",
+      "command": "EVENT_IF_VALUE",
+      "args": {
+        "comparator": 20,
+        "operator": ">=",
+        "variable": "0"
+      },
+      "children": {
+        "false": [
+          {
+            "id": "827ac6a5-e2fd-488b-8957-127c1bc9ae97",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "direction": "down",
+              "fadeSpeed": "2",
+              "sceneId": "5780d198-a0f3-4410-8832-ca0f713b4651",
+              "x": {
+                "type": "number",
+                "value": 10
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              }
+            }
+          }
+        ],
+        "true": [
+          {
+            "id": "7ec670ee-09fa-4c40-9a28-aaa2e3a84e61",
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "variable": "6"
+            }
+          },
+          {
+            "id": "01130487-4727-4cc5-bcd6-531552429016",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "comparator": 0,
+              "operator": "<=",
+              "variable": "1"
+            },
+            "children": {
+              "false": [],
+              "true": [
+                {
+                  "id": "9655c01c-3943-4de4-978c-2fdeb019d184",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "078441f6-4acf-4ef4-8459-af20bff690b1",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "c8c939a6-5dc4-4312-b023-9c0e8d212c1c",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "9fb4f10a-2651-4e7c-9bf5-2c42b45b3173",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "3f159597-ab72-45af-b88e-537cc9f439fa",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "d5f7eef2-b767-4580-82f9-22ff4c8c78c9",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "cf8f097d-7c47-48c2-bbf2-1a1bc7006169",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "de81cad8-63a4-4a17-bdbf-80e6b4f8d6bd",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "00289e4f-6026-43b4-86a4-f8fd9a875453",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "comparator": 0,
+              "operator": "<=",
+              "variable": "2"
+            },
+            "children": {
+              "false": [],
+              "true": [
+                {
+                  "id": "dfa465ef-f32b-4fdd-bd2a-e47645ca6df2",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "1165c58b-3d1d-443b-ad69-45afb533a727",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "9cab4dcc-286f-45ea-ad33-eca81cc208f0",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "8b905bfe-7f90-4489-962f-0060f0adbe9f",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "74028936-d497-4401-a87b-8b1d8758be62",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "comparator": 0,
+              "operator": "<=",
+              "variable": "3"
+            },
+            "children": {
+              "false": [],
+              "true": [
+                {
+                  "id": "a6b44426-a52f-4ccc-9a51-ba6db30d1a40",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                },
+                {
+                  "id": "22276916-beb2-4407-8b31-ec43a847c731",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "f4983821-fa29-4dba-a2c9-9b5d0dacfae9",
+            "command": "EVENT_IF_VALUE",
+            "args": {
+              "comparator": 0,
+              "operator": "<=",
+              "variable": "4"
+            },
+            "children": {
+              "false": [],
+              "true": [
+                {
+                  "id": "2cc65461-d09a-4d17-bf50-27231d26a369",
+                  "command": "EVENT_INC_VALUE",
+                  "args": {
+                    "variable": "6"
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "id": "ad9afb10-36fc-4ba8-8bdc-056ac571baff",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "direction": "down",
+              "fadeSpeed": "2",
+              "sceneId": "85b7c1f8-22eb-4a1a-822d-11c0fdff48a9",
+              "x": {
+                "type": "number",
+                "value": 10
+              },
+              "y": {
+                "type": "number",
+                "value": 9
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "00168+"
+}

@@ -1,0 +1,331 @@
+{
+  "_resourceType": "scene",
+  "id": "85b7c1f8-22eb-4a1a-822d-11c0fdff48a9",
+  "_index": 3,
+  "type": "TOPDOWN",
+  "name": "result",
+  "symbol": "scene_result",
+  "x": 880,
+  "y": 100,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "f8b1c7ad-7bb2-44b2-8189-175ae8698f11",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "id": "646121ea-2925-4314-bd18-6e9183708f19",
+      "command": "EVENT_SWITCH",
+      "args": {
+        "variable": "6",
+        "choices": 16,
+        "value0": 0,
+        "value1": 1,
+        "value2": 2,
+        "value3": 3,
+        "value4": 4,
+        "value5": 5,
+        "value6": 6,
+        "value7": 7,
+        "value8": 8,
+        "value9": 9,
+        "value10": 10,
+        "value11": 11,
+        "value12": 12,
+        "value13": 13,
+        "value14": 14,
+        "value15": 15
+      },
+      "children": {
+        "false": [],
+        "true0": [
+          {
+            "id": "mbti-r0a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ESTJ\nThe Executive"
+            }
+          },
+          {
+            "id": "mbti-r0b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Organized, direct.\nRuns things well.\nValues order."
+            }
+          }
+        ],
+        "true1": [
+          {
+            "id": "mbti-r1a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ESTP\nThe Doer"
+            }
+          },
+          {
+            "id": "mbti-r1b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Bold, practical.\nActs on impulse.\nLives for now."
+            }
+          }
+        ],
+        "true2": [
+          {
+            "id": "mbti-r2a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ESFJ\nThe Caregiver"
+            }
+          },
+          {
+            "id": "mbti-r2b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Warm, dutiful.\nKeeps folks close.\nLoyal to friends."
+            }
+          }
+        ],
+        "true3": [
+          {
+            "id": "mbti-r3a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ESFP\nThe Performer"
+            }
+          },
+          {
+            "id": "mbti-r3b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Lively, social.\nLoves the moment.\nEasy to befriend."
+            }
+          }
+        ],
+        "true4": [
+          {
+            "id": "mbti-r4a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ENTJ\nThe Commander"
+            }
+          },
+          {
+            "id": "mbti-r4b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Bold, strategic.\nLeads from front.\nDrives results."
+            }
+          }
+        ],
+        "true5": [
+          {
+            "id": "mbti-r5a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ENTP\nThe Debater"
+            }
+          },
+          {
+            "id": "mbti-r5b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Quick, curious.\nLoves big ideas.\nPlays devil's ad."
+            }
+          }
+        ],
+        "true6": [
+          {
+            "id": "mbti-r6a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ENFJ\nThe Mentor"
+            }
+          },
+          {
+            "id": "mbti-r6b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Inspires others.\nWarm and driven.\nBuilds harmony."
+            }
+          }
+        ],
+        "true7": [
+          {
+            "id": "mbti-r7a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ENFP\nThe Champion"
+            }
+          },
+          {
+            "id": "mbti-r7b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Upbeat, creative.\nSees potential.\nFollows sparks."
+            }
+          }
+        ],
+        "true8": [
+          {
+            "id": "mbti-r8a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ISTJ\nThe Inspector"
+            }
+          },
+          {
+            "id": "mbti-r8b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Steady, careful.\nKeeps promises.\nValues rules."
+            }
+          }
+        ],
+        "true9": [
+          {
+            "id": "mbti-r9a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ISTP\nThe Crafter"
+            }
+          },
+          {
+            "id": "mbti-r9b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Quiet, hands-on.\nFixes problems.\nActs when ready."
+            }
+          }
+        ],
+        "true10": [
+          {
+            "id": "mbti-r10a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ISFJ\nThe Defender"
+            }
+          },
+          {
+            "id": "mbti-r10b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Kind, loyal.\nProtects others.\nQuietly strong."
+            }
+          }
+        ],
+        "true11": [
+          {
+            "id": "mbti-r11a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "ISFP\nThe Artist"
+            }
+          },
+          {
+            "id": "mbti-r11b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Gentle, tuneful.\nLives own style.\nFeels deeply."
+            }
+          }
+        ],
+        "true12": [
+          {
+            "id": "mbti-r12a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "INTJ\nThe Architect"
+            }
+          },
+          {
+            "id": "mbti-r12b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Strategic mind.\nPlans long term.\nIndependent."
+            }
+          }
+        ],
+        "true13": [
+          {
+            "id": "mbti-r13a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "INTP\nThe Thinker"
+            }
+          },
+          {
+            "id": "mbti-r13b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Analytic, calm.\nQuestions all.\nFinds patterns."
+            }
+          }
+        ],
+        "true14": [
+          {
+            "id": "mbti-r14a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "INFJ\nThe Advocate"
+            }
+          },
+          {
+            "id": "mbti-r14b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Insightful, deep.\nSeeks meaning.\nQuiet resolve."
+            }
+          }
+        ],
+        "true15": [
+          {
+            "id": "mbti-r15a",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "INFP\nThe Healer"
+            }
+          },
+          {
+            "id": "mbti-r15b",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "Idealist at heart.\nValues truth.\nGuided by hope."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "e42aa258-a385-4965-b24a-36e22e5556cb",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "Press A to\nrestart."
+      }
+    },
+    {
+      "id": "d8ddec1a-be4b-4c31-b3e0-070882a42b95",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "direction": "down",
+        "fadeSpeed": "2",
+        "sceneId": "46dec50d-b02e-43b6-a959-2313d2752738",
+        "x": {
+          "type": "number",
+          "value": 10
+        },
+        "y": {
+          "type": "number",
+          "value": 9
+        }
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "00168+"
+}

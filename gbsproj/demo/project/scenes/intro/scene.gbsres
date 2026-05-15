@@ -1,0 +1,60 @@
+{
+  "_resourceType": "scene",
+  "id": "0f5171c6-1c2f-4cb3-834c-3b4f419c1c82",
+  "_index": 1,
+  "type": "TOPDOWN",
+  "name": "intro",
+  "symbol": "scene_intro",
+  "x": 360,
+  "y": 100,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "f8b1c7ad-7bb2-44b2-8189-175ae8698f11",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "id": "i0001-0000-0000-0000-000000000001",
+      "command": "EVENT_RESET_VARIABLES",
+      "args": {}
+    },
+    {
+      "id": "i0001-0000-0000-0000-000000000002",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "20 quick questions.\nA = top option.\nB = lower option."
+      }
+    },
+    {
+      "id": "i0001-0000-0000-0000-000000000003",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "No right answers.\nGo with your gut.\nReady? Press A."
+      }
+    },
+    {
+      "id": "i0001-0000-0000-0000-000000000004",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "direction": "down",
+        "fadeSpeed": "2",
+        "sceneId": "5780d198-a0f3-4410-8832-ca0f713b4651",
+        "x": {
+          "type": "number",
+          "value": 10
+        },
+        "y": {
+          "type": "number",
+          "value": 9
+        }
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "00168+"
+}

@@ -1,0 +1,15 @@
+# Local Claude Code config — never commit (would leak API keys)
+.mcp.json
+
+# GB Studio build artifacts
+gbsproj/demo/build/
+gbsproj/demo/cache/
+
+# OS / editor
+.DS_Store
+*.bak
+*.sav
+*.icloud
+
+# GB Studio editor-local user settings (per-machine zoom etc.)
+gbsproj/demo/project/user_settings.gbsres

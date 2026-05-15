@@ -1,0 +1,24 @@
+{
+  "$schema": "./personality-types.schema.json",
+  "version": 1,
+  "encodingNote": "index = (E?0:1)*8 + (S?0:1)*4 + (T?0:1)*2 + (J?0:1). Bit 3 E/I, bit 2 S/N, bit 1 T/F, bit 0 J/P. So index 0 = ESTJ, index 15 = INFP.",
+  "constraints": "nickname <=18 chars; each blurb line <=18 chars; max 3 blurb lines; ASCII only.",
+  "types": [
+    { "code": "ESTJ", "index": 0,  "nickname": "The Executive",   "blurb": ["Organized, direct.", "Runs things well.", "Values order."] },
+    { "code": "ESTP", "index": 1,  "nickname": "The Doer",        "blurb": ["Bold, practical.", "Acts on impulse.", "Lives for now."] },
+    { "code": "ESFJ", "index": 2,  "nickname": "The Caregiver",   "blurb": ["Warm, dutiful.", "Keeps folks close.", "Loyal to friends."] },
+    { "code": "ESFP", "index": 3,  "nickname": "The Performer",   "blurb": ["Lively, social.", "Loves the moment.", "Easy to befriend."] },
+    { "code": "ENTJ", "index": 4,  "nickname": "The Commander",   "blurb": ["Bold, strategic.", "Leads from front.", "Drives results."] },
+    { "code": "ENTP", "index": 5,  "nickname": "The Debater",     "blurb": ["Quick, curious.", "Loves big ideas.", "Plays devil's ad."] },
+    { "code": "ENFJ", "index": 6,  "nickname": "The Mentor",      "blurb": ["Inspires others.", "Warm and driven.", "Builds harmony."] },
+    { "code": "ENFP", "index": 7,  "nickname": "The Champion",    "blurb": ["Upbeat, creative.", "Sees potential.", "Follows sparks."] },
+    { "code": "ISTJ", "index": 8,  "nickname": "The Inspector",   "blurb": ["Steady, careful.", "Keeps promises.", "Values rules."] },
+    { "code": "ISTP", "index": 9,  "nickname": "The Crafter",     "blurb": ["Quiet, hands-on.", "Fixes problems.", "Acts when ready."] },
+    { "code": "ISFJ", "index": 10, "nickname": "The Defender",    "blurb": ["Kind, loyal.", "Protects others.", "Quietly strong."] },
+    { "code": "ISFP", "index": 11, "nickname": "The Artist",      "blurb": ["Gentle, tuneful.", "Lives own style.", "Feels deeply."] },
+    { "code": "INTJ", "index": 12, "nickname": "The Architect",   "blurb": ["Strategic mind.", "Plans long term.", "Independent."] },
+    { "code": "INTP", "index": 13, "nickname": "The Thinker",     "blurb": ["Analytic, calm.", "Questions all.", "Finds patterns."] },
+    { "code": "INFJ", "index": 14, "nickname": "The Advocate",    "blurb": ["Insightful, deep.", "Seeks meaning.", "Quiet resolve."] },
+    { "code": "INFP", "index": 15, "nickname": "The Healer",      "blurb": ["Idealist at heart.", "Values truth.", "Guided by hope."] }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "$schema": "./questions.schema.json",
+  "version": 2,
+  "totalQuestions": 20,
+  "perDimension": 5,
+  "notes": "Each entry MUST satisfy: dimension in {EI,SN,TF,JP}; choiceA.scores and choiceB.scores are the two letters of dimension, one each; prompt <=36 chars; choice text <=14 chars; ASCII only (see ../CLAUDE.md language decision).",
+  "questions": [
+    {
+      "id": "q01",
+      "dimension": "EI",
+      "prompt": "At a party, you tend to:",
+      "choiceA": { "text": "Mingle widely", "scores": "E" },
+      "choiceB": { "text": "Chat with one", "scores": "I" }
+    },
+    {
+      "id": "q02",
+      "dimension": "SN",
+      "prompt": "You trust more:",
+      "choiceA": { "text": "Facts and data", "scores": "S" },
+      "choiceB": { "text": "Hunches, hints", "scores": "N" }
+    },
+    {
+      "id": "q03",
+      "dimension": "TF",
+      "prompt": "When deciding, you lead with:",
+      "choiceA": { "text": "Logic first", "scores": "T" },
+      "choiceB": { "text": "People first", "scores": "F" }
+    },
+    {
+      "id": "q04",
+      "dimension": "JP",
+      "prompt": "You prefer to:",
+      "choiceA": { "text": "Plan ahead", "scores": "J" },
+      "choiceB": { "text": "Stay flexible", "scores": "P" }
+    },
+    {
+      "id": "q05",
+      "dimension": "EI",
+      "prompt": "After a busy week:",
+      "choiceA": { "text": "Go out & mix", "scores": "E" },
+      "choiceB": { "text": "Stay in, rest", "scores": "I" }
+    },
+    {
+      "id": "q06",
+      "dimension": "SN",
+      "prompt": "When reading, you pick:",
+      "choiceA": { "text": "A how-to guide", "scores": "S" },
+      "choiceB": { "text": "An ideas book", "scores": "N" }
+    },
+    {
+      "id": "q07",
+      "dimension": "TF",
+      "prompt": "A friend is upset. You:",
+      "choiceA": { "text": "Offer advice", "scores": "T" },
+      "choiceB": { "text": "Sit and listen", "scores": "F" }
+    },
+    {
+      "id": "q08",
+      "dimension": "JP",
+      "prompt": "Your desk tends to be:",
+      "choiceA": { "text": "Neat, sorted", "scores": "J" },
+      "choiceB": { "text": "Busy, alive", "scores": "P" }
+    },
+    {
+      "id": "q09",
+      "dimension": "EI",
+      "prompt": "In a new group, you:",
+      "choiceA": { "text": "Say hi first", "scores": "E" },
+      "choiceB": { "text": "Wait, observe", "scores": "I" }
+    },
+    {
+      "id": "q10",
+      "dimension": "SN",
+      "prompt": "You notice first:",
+      "choiceA": { "text": "What is there", "scores": "S" },
+      "choiceB": { "text": "What could be", "scores": "N" }
+    },
+    {
+      "id": "q11",
+      "dimension": "TF",
+      "prompt": "Good feedback is:",
+      "choiceA": { "text": "Clear, honest", "scores": "T" },
+      "choiceB": { "text": "Kind, gentle", "scores": "F" }
+    },
+    {
+      "id": "q12",
+      "dimension": "JP",
+      "prompt": "Deadlines make you:",
+      "choiceA": { "text": "Start early", "scores": "J" },
+      "choiceB": { "text": "Sprint at end", "scores": "P" }
+    },
+    {
+      "id": "q13",
+      "dimension": "EI",
+      "prompt": "You think best:",
+      "choiceA": { "text": "Out loud", "scores": "E" },
+      "choiceB": { "text": "Alone, quiet", "scores": "I" }
+    },
+    {
+      "id": "q14",
+      "dimension": "SN",
+      "prompt": "In problems you focus on:",
+      "choiceA": { "text": "The details", "scores": "S" },
+      "choiceB": { "text": "Big picture", "scores": "N" }
+    },
+    {
+      "id": "q15",
+      "dimension": "TF",
+      "prompt": "You value more:",
+      "choiceA": { "text": "Fairness", "scores": "T" },
+      "choiceB": { "text": "Harmony", "scores": "F" }
+    },
+    {
+      "id": "q16",
+      "dimension": "JP",
+      "prompt": "Trips feel best when:",
+      "choiceA": { "text": "Fully planned", "scores": "J" },
+      "choiceB": { "text": "Loose and free", "scores": "P" }
+    },
+    {
+      "id": "q17",
+      "dimension": "EI",
+      "prompt": "Long weekends feel best:",
+      "choiceA": { "text": "Full of plans", "scores": "E" },
+      "choiceB": { "text": "Mostly quiet", "scores": "I" }
+    },
+    {
+      "id": "q18",
+      "dimension": "SN",
+      "prompt": "You describe yourself as:",
+      "choiceA": { "text": "Down to earth", "scores": "S" },
+      "choiceB": { "text": "Head in clouds", "scores": "N" }
+    },
+    {
+      "id": "q19",
+      "dimension": "TF",
+      "prompt": "When judging, you ask:",
+      "choiceA": { "text": "Is it true?", "scores": "T" },
+      "choiceB": { "text": "Does it help?", "scores": "F" }
+    },
+    {
+      "id": "q20",
+      "dimension": "JP",
+      "prompt": "You finish tasks:",
+      "choiceA": { "text": "Well ahead", "scores": "J" },
+      "choiceB": { "text": "Right on time", "scores": "P" }
+    }
+  ]
+}
